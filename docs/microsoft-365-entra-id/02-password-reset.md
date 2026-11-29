@@ -32,6 +32,11 @@ The test user was **James Smith**. All results below are limited to actions that
 **Purpose:**  
 To open the user account that requires a password reset.
 
+<img width="2553" height="754" alt="image" src="https://github.com/user-attachments/assets/47b45b4f-c5f4-4aaa-9788-6b6bd966fd77" />
+<img width="1665" height="1152" alt="image" src="https://github.com/user-attachments/assets/1d84ce2d-d2c1-41cd-bf20-540251357b2b" />
+<img width="2545" height="1350" alt="image" src="https://github.com/user-attachments/assets/cd41efb5-93eb-40a7-81f9-2459d3f5f9a0" />
+
+
 ### Step 2. Run the password reset action
 
 1. From the user's management page, select **Reset password**.
@@ -49,6 +54,11 @@ To open the user account that requires a password reset.
 - The temporary password was not included in this document.
 - Do not include the temporary password in screenshots, terminal output, or public repository content.
 
+<img width="1140" height="820" alt="image" src="https://github.com/user-attachments/assets/1df7be5f-e11b-40cc-b17e-f154cd115745" />
+<img width="2548" height="1351" alt="image" src="https://github.com/user-attachments/assets/5204ad92-9d23-435d-ace4-751ea8556082" />
+<img width="227" height="195" alt="image" src="https://github.com/user-attachments/assets/222fe679-10bd-4d4e-b11f-feecc8c4f77d" />
+
+
 ## 4. Verify the First Sign-in
 
 ### Step 3. Sign in as James Smith
@@ -63,6 +73,12 @@ To open the user account that requires a password reset.
 - James Smith was able to proceed through sign-in using the temporary password.
 - The sign-in flow displayed a prompt to create a new password.
 
+<img width="2559" height="1204" alt="image" src="https://github.com/user-attachments/assets/1bbce326-90c8-4af8-abe0-007c714c6817" />
+<img width="331" height="306" alt="image" src="https://github.com/user-attachments/assets/653abb0d-4cb7-4e28-b4ec-2154c085ab91" />
+<img width="660" height="613" alt="image" src="https://github.com/user-attachments/assets/d4f5c762-7708-4796-afac-23f7d3d9435a" />
+<img width="658" height="505" alt="image" src="https://github.com/user-attachments/assets/ab06842a-6733-4a9c-aa0a-04d3eebde22a" />
+
+
 ### Step 4. Change the temporary password
 
 1. Enter a new password.
@@ -76,6 +92,10 @@ To open the user account that requires a password reset.
 - James Smith was able to sign in after changing the password.
 
 > The temporary password and the replacement password are not recorded in this repository.
+
+<img width="660" height="688" alt="image" src="https://github.com/user-attachments/assets/e5a94cd9-5992-43de-b7c6-b77e3335eae9" />
+<img width="2550" height="1408" alt="image" src="https://github.com/user-attachments/assets/4a2be15f-1b25-4100-93a6-c47f5e696978" />
+
 
 ## 5. Verification Summary
 
@@ -98,22 +118,7 @@ A temporary password is an initial credential issued as part of an administrativ
 
 Requiring a password change after an administrative reset helps ensure that the temporary credential is replaced by a password known to the user. The temporary credential should be handled securely and should not be shared through public documentation.
 
-### Help Desk relevance
-
-A Help Desk technician may need to verify a user's identity, perform an authorized password reset, communicate the temporary credential through an approved secure channel, and confirm that the user can complete the password-change process. Password resets should only be performed under the organisation's identity-verification and access-control procedures.
-
-## 7. Screenshot Evidence
-
-Add screenshots captured during the lab. Before uploading, confirm that no password, temporary credential, recovery code, or other secret is visible.
-
-| Suggested filename | Evidence |
-|---|---|
-| `01-user-overview.png` | James Smith's user overview in Microsoft Entra admin center |
-| `02-password-reset-result.png` | Password reset result, with the temporary password fully hidden |
-| `03-force-password-change.png` | First-sign-in password-change prompt, with all password fields hidden |
-| `04-password-change-success.png` | Successful completion of the password change or subsequent signed-in state, with sensitive information hidden |
-
-## 8. Conclusion
+## 7. Conclusion
 
 The password reset workflow was completed and verified. The administrator reset James Smith's password, the temporary password was displayed, the user signed in with that temporary password, the sign-in flow required a new password, and the user successfully signed in after changing it.
 
