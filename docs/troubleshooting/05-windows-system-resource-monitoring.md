@@ -2,7 +2,7 @@
 
 ## 1. Overview
 
-This lab documents a Windows performance investigation on a Windows 11 client VM, `CLIENT01-NEW`.
+This lab documents a Windows performance investigation on a Windows 11 client VM, `CLIENT01`.
 
 The scenario is a Help Desk request:
 
@@ -18,7 +18,7 @@ The purpose is to identify potential resource bottlenecks, understand Windows pe
 
 | Item | Value |
 |---|---|
-| Client VM | CLIENT01-NEW |
+| Client VM | CLIENT01 |
 | Operating System | Windows 11 |
 | Domain | corp.test |
 | RAM | 4.0 GB |
@@ -636,7 +636,7 @@ Its purpose, exposure, and necessity must be evaluated.
 
 PowerShell provides a way to inspect TCP endpoints and their states.
 
-The following command was executed on `CLIENT01-NEW`.
+The following command was executed on `CLIENT01`.
 
 **Command:**
 
