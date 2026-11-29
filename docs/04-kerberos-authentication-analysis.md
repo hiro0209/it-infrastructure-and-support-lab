@@ -52,7 +52,7 @@ The investigation followed this sequence:
 
 ### 4.1 Clearing the Kerberos Ticket Cache
 
-**Execution location:** CLIENT01-NEW – PowerShell
+**Execution location:** CLIENT01 – PowerShell
 
 ```powershell
 klist purge
@@ -142,7 +142,7 @@ The TGT is encrypted using the `krbtgt` account's key. The encrypted data in the
 
 ### 5.1 Requesting the LDAP Service Ticket
 
-**Execution location:** CLIENT01-NEW – PowerShell
+**Execution location:** CLIENT01 – PowerShell
 
 ```powershell
 klist get ldap/dc01.corp.test
@@ -227,7 +227,7 @@ This indicates that Wireshark did not have the required key to decrypt that port
 
 ### 6.1 Performing an LDAP Directory Search
 
-**Execution location:** CLIENT01-NEW – PowerShell
+**Execution location:** CLIENT01 – PowerShell
 
 ```powershell
 ([adsisearcher]"(objectClass=domainDNS)").FindOne().Properties.distinguishedname
