@@ -48,7 +48,7 @@ The Domain Controller was configured in the previous stage.
 
 | Item | Configuration |
 |---|---|
-| Virtual Machine Name | CLIENT01-NEW |
+| Virtual Machine Name | CLIENT01 |
 | Operating System | Windows 11 Enterprise Evaluation |
 | RAM | 4096 MB |
 | CPU | 2 virtual processors |
@@ -66,7 +66,7 @@ Both virtual machines communicate through the VirtualBox Host-only network.
 | Device | Role | IPv4 Address |
 |---|---|---|
 | DC01 | Domain Controller and DNS Server | 192.168.56.10 |
-| CLIENT01-NEW | Domain-joined Windows client | 192.168.56.105 |
+| CLIENT01 | Domain-joined Windows client | 192.168.56.105 |
 
 The client uses DC01 as its DNS server.
 
@@ -76,7 +76,7 @@ This is important because Active Directory relies on DNS to locate domain contro
 
 ### 4.1 Create the Virtual Machine
 
-A new virtual machine named `CLIENT01-NEW` was created in VirtualBox.
+A new virtual machine named `CLIENT01` was created in VirtualBox.
 
 The Windows 11 Enterprise Evaluation ISO was selected as the installation media.
 
@@ -102,7 +102,7 @@ It improves usability through features such as:
 
 Installation procedure:
 
-1. Start CLIENT01-NEW.
+1. Start CLIENT01.
 2. Open the VirtualBox Devices menu.
 3. Select Insert Guest Additions CD Image.
 4. Open File Explorer inside Windows 11.
@@ -118,7 +118,7 @@ The client must be connected to the same virtual network as DC01.
 
 The following settings were configured under:
 
-**VirtualBox Manager → CLIENT01-NEW → Settings → Network → Adapter 1**
+**VirtualBox Manager → CLIENT01 → Settings → Network → Adapter 1**
 
 | Setting | Value |
 |---|---|
@@ -138,7 +138,7 @@ For this lab, it provides a network environment in which the Windows client can 
 
 ## 6. Verify the Client Network Configuration
 
-After starting CLIENT01-NEW, PowerShell was opened with administrator privileges.
+After starting CLIENT01, PowerShell was opened with administrator privileges.
 
 ### 6.1 Check the IP Configuration
 
@@ -187,7 +187,7 @@ Displays the DNS server addresses configured for the specified network interface
 
 Active Directory clients must use the DNS infrastructure that contains the domain's Active Directory service records.
 
-The command was used to check whether CLIENT01-NEW was using DC01 as its DNS server.
+The command was used to check whether CLIENT01 was using DC01 as its DNS server.
 
 The DNS server needed to be:
 
@@ -351,7 +351,7 @@ This test verifies LDAP service discovery through DNS. It does not directly veri
 
 ## 9. Join the Windows Client to the Active Directory Domain
 
-After confirming DNS resolution, CLIENT01-NEW was joined to the existing Active Directory domain.
+After confirming DNS resolution, CLIENT01 was joined to the existing Active Directory domain.
 
 Procedure:
 
@@ -450,7 +450,7 @@ Domain Name: corp.test
 Forest Name: corp.test
 ```
 
-This confirmed that CLIENT01-NEW successfully discovered DC01.
+This confirmed that CLIENT01 successfully discovered DC01.
 
 ## 11. Troubleshooting and Diagnostic Approach
 
@@ -541,7 +541,7 @@ The following results were confirmed after completing the configuration.
 
 ## 13. Outcome and Next Stage
 
-CLIENT01-NEW was successfully configured as a Windows 11 domain-joined client in the existing `corp.test` Active Directory environment.
+CLIENT01 was successfully configured as a Windows 11 domain-joined client in the existing `corp.test` Active Directory environment.
 
 The client can:
 
