@@ -1,3 +1,5 @@
+# User Management
+
 ## 1. Overview
 
 This document records practical user account management tasks performed in Microsoft Entra ID.
