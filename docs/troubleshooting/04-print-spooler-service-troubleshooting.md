@@ -22,7 +22,7 @@ The troubleshooting process included:
 |---|---|
 | Virtualization | Oracle VirtualBox |
 | Client Operating System | Windows 11 |
-| Client Hostname | CLIENT01-NEW |
+| Client Hostname | CLIENT01 |
 | Domain Controller | DC01 |
 | Domain | `corp.test` |
 | Service | Print Spooler |
@@ -72,7 +72,7 @@ The Print Spooler service was configured to run under the Local System account.
 
 ### Step 1. Open the Services Management Console
 
-**Execution location:** CLIENT01-NEW
+**Execution location:** CLIENT01
 
 **GUI navigation:**
 
@@ -92,7 +92,7 @@ The Print Spooler service was located in the service list.
 
 ### Step 2. Examine Service Properties
 
-**Execution location:** CLIENT01-NEW
+**Execution location:** CLIENT01
 
 **GUI navigation:**
 
@@ -132,7 +132,7 @@ Simplified printing workflow:
 
 ### Step 3. Examine Service Dependencies
 
-**Execution location:** CLIENT01-NEW
+**Execution location:** CLIENT01
 
 **GUI navigation:**
 
@@ -169,7 +169,7 @@ RPC (Remote Procedure Call) is a Windows communication mechanism that allows pro
 
 ### Step 4. Investigate the Stop Option
 
-**Execution location:** CLIENT01-NEW
+**Execution location:** CLIENT01
 
 Initially, the Stop option for Print Spooler was unavailable.
 
@@ -237,7 +237,7 @@ A standard domain user does not automatically have permission to manage services
 
 ### Step 5. Stop the Print Spooler Service
 
-**Execution location:** CLIENT01-NEW
+**Execution location:** CLIENT01
 
 **GUI navigation:**
 
@@ -283,7 +283,7 @@ Stopping a service manually does not automatically change its startup configurat
 
 ### Step 6. Restart the Print Spooler Service
 
-**Execution location:** CLIENT01-NEW
+**Execution location:** CLIENT01
 
 **GUI navigation:**
 
@@ -313,7 +313,7 @@ The Print Spooler service successfully returned to the Running state.
 
 ### Step 7. Verify Service Status
 
-**Execution location:** CLIENT01-NEW
+**Execution location:** CLIENT01
 
 **Command:**
 
