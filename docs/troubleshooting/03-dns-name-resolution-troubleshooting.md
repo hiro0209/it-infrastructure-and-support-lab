@@ -17,14 +17,14 @@ The investigation focused on:
 
 | Device | Operating System | Hostname | IP Address |
 |---|---|---|---|
-| Client | Windows 11 | CLIENT01-NEW | `192.168.56.105` |
+| Client | Windows 11 | CLIENT01 | `192.168.56.105` |
 | Domain Controller / DNS Server | Windows Server 2025 | DC01 | `192.168.56.10` |
 
 **Domain:** `corp.test`
 
 ### Network Configuration
 
-CLIENT01-NEW uses two network adapters.
+CLIENT01 uses two network adapters.
 
 | Adapter | IPv4 Address | Default Gateway | Purpose |
 |---|---|---|---|
@@ -41,7 +41,7 @@ The absence of a default gateway on the Host-only adapter is expected in this co
 
 ### Step 1. Examine Client DNS Configuration
 
-**Execution location:** CLIENT01-NEW
+**Execution location:** CLIENT01
 
 **Command:**
 
@@ -81,7 +81,7 @@ External traffic is forwarded through the NAT adapter's default gateway (`10.0.3
 
 ### Step 2. Test External DNS Resolution
 
-**Execution location:** CLIENT01-NEW
+**Execution location:** CLIENT01
 
 **Command:**
 
@@ -139,7 +139,7 @@ The reason for the initial timeout could not be confirmed. The issue was not rep
 
 ### Step 3. Test Internal DNS Resolution
 
-**Execution location:** CLIENT01-NEW
+**Execution location:** CLIENT01
 
 **Command:**
 
@@ -198,7 +198,7 @@ This confirmed that the internal forward DNS lookup was working correctly.
 
 ### Step 4. Perform a Reverse DNS Lookup
 
-**Execution location:** CLIENT01-NEW
+**Execution location:** CLIENT01
 
 **Command:**
 
@@ -421,7 +421,7 @@ The PTR record was successfully created.
 
 ### Step 8. Verify Reverse DNS Resolution
 
-**Execution location:** CLIENT01-NEW
+**Execution location:** CLIENT01
 
 **Command:**
 
@@ -571,7 +571,7 @@ These records are created as part of the DNS zone structure. They do not replace
 
 ### 7.9 Why Was the Host-only Default Gateway Not Configured?
 
-The Host-only adapter did not require a default gateway because DC01 and CLIENT01-NEW communicated within the same directly connected subnet.
+The Host-only adapter did not require a default gateway because DC01 and CLIENT01 communicated within the same directly connected subnet.
 
 The NAT adapter provided the default gateway (`10.0.3.2`) for external network communication.
 
