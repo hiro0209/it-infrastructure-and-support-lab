@@ -14,7 +14,7 @@ The objective is to understand how administrators maintain user information and 
 |---|---|
 | Server | Windows Server 2025 |
 | Domain Controller | DC01 |
-| Client | CLIENT01-NEW |
+| Client | CLIENT01 |
 | Domain | corp.test |
 | Test User | testuser01 |
 | GUI Tool | Active Directory Users and Computers |
