@@ -10,12 +10,12 @@ The objective was to understand the network configuration and verify basic netwo
 
 | Device | Operating System | Hostname |
 |---|---|---|
-| Client | Windows 11 | CLIENT01-NEW |
+| Client | Windows 11 | CLIENT01 |
 | Domain Controller | Windows Server 2025 | DC01 |
 
 **Domain:** `corp.test`
 
-CLIENT01-NEW had two network adapters configured:
+CLIENT01 had two network adapters configured:
 
 | Adapter | IPv4 Address | DHCP Server |
 |---|---|---|
@@ -26,7 +26,7 @@ CLIENT01-NEW had two network adapters configured:
 
 ### Step 1. Examine Network Configuration
 
-**Execution location:** CLIENT01-NEW
+**Execution location:** CLIENT01
 
 **Command:**
 
@@ -66,7 +66,7 @@ Screenshot2:
 
 ### Step 2. Test External IP Connectivity
 
-**Execution location:** CLIENT01-NEW
+**Execution location:** CLIENT01
 
 **Command:**
 
@@ -97,7 +97,7 @@ Screenshot3:
 
 ### Step 3. Examine the IPv4 Routing Table
 
-**Execution location:** CLIENT01-NEW
+**Execution location:** CLIENT01
 
 **Command:**
 
@@ -141,7 +141,7 @@ Windows uses the routing table and the longest prefix match rule to select the a
 
 ### Step 4. Perform a DNS Lookup
 
-**Execution location:** CLIENT01-NEW
+**Execution location:** CLIENT01
 
 **Command:**
 
@@ -182,7 +182,7 @@ It does not, by itself, prove that DNS name resolution is failing.
 
 ### Step 5. Perform a Reverse DNS Lookup
 
-**Execution location:** CLIENT01-NEW
+**Execution location:** CLIENT01
 
 **Command:**
 
@@ -226,7 +226,7 @@ Further DNS investigation would be required to confirm the exact cause.
 
 ### Step 6. Renew DHCP Leases
 
-**Execution location:** CLIENT01-NEW
+**Execution location:** CLIENT01
 
 **Command:**
 
