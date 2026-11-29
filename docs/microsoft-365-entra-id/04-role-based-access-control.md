@@ -48,7 +48,11 @@ The Helpdesk Administrator role is a Microsoft Entra built-in role. Its document
 To manage directory-role assignments for the selected user.
 
 **Screenshot:**  
-<!-- Add screenshot: James Smith > Assigned roles, before assignment / Add assignments action. -->
+<img width="1049" height="551" alt="image" src="https://github.com/user-attachments/assets/447c7186-df6a-4589-b53a-2821d9d4f09e" />
+<img width="1050" height="554" alt="image" src="https://github.com/user-attachments/assets/e38dab13-3937-4d78-9c9e-5f7d9dbe6f8f" />
+<img width="2547" height="1341" alt="image" src="https://github.com/user-attachments/assets/c225826b-bc7c-4f36-ad78-5e8487a27bb5" />
+
+
 
 ### Step 2. Select and assign the built-in role
 
@@ -65,7 +69,10 @@ To grant the selected test user the permissions associated with the Helpdesk Adm
 - The assignment was subsequently visible in the user's **Assigned roles** area.
 
 **Screenshot:**  
-<!-- Add screenshot: Helpdesk Administrator displayed in James Smith's Assigned roles list. -->
+<img width="2547" height="1342" alt="image" src="https://github.com/user-attachments/assets/1fad5a53-1ecc-4e95-836c-4bf7236eb06e" />
+<img width="1278" height="1338" alt="image" src="https://github.com/user-attachments/assets/a81731b0-3bfa-4bbf-850c-fec6a36ac2f5" />
+<img width="2548" height="1341" alt="image" src="https://github.com/user-attachments/assets/6c4ba399-707e-4315-8510-bc0e14414f6d" />
+
 
 ## 5. Remove the Role Assignment
 
@@ -86,7 +93,13 @@ To revoke the temporary administrative role assignment after the lab exercise.
 - The role was no longer assigned to James Smith through this assignment.
 
 **Screenshot:**  
-<!-- Add screenshot: James Smith's Assigned roles list after Helpdesk Administrator was removed. -->
+<img width="2148" height="957" alt="image" src="https://github.com/user-attachments/assets/6dc7bbcf-e3ce-4561-ba66-af3775188497" />
+
+<img width="1729" height="1201" alt="image" src="https://github.com/user-attachments/assets/0503e104-f5d7-4b28-b7e7-396928bb38e7" />
+
+<img width="2149" height="1339" alt="image" src="https://github.com/user-attachments/assets/b2778ace-6cbb-40a6-9684-a7458f998871" />
+
+<img width="2151" height="1341" alt="image" src="https://github.com/user-attachments/assets/ee20ab84-cf40-4392-8588-3b0f9dd3f11f" />
 
 ## 6. Verification Summary
 
@@ -105,8 +118,6 @@ The Entra admin center displayed a notice that **Microsoft Entra ID Premium P1 o
 
 This exercise used the existing **built-in Helpdesk Administrator** role. It did not involve creating a custom role or configuring Privileged Identity Management (PIM).
 
-Licensing requirements differ by feature. Do not interpret the custom-role licensing notice as proof that every built-in role assignment requires Premium licensing. In this lab tenant, the built-in role assignment and removal workflow was completed.
-
 ## 8. Security Considerations
 
 ### Principle of least privilege
@@ -121,7 +132,6 @@ Because the portal identifies Helpdesk Administrator as a privileged role:
 - Review role assignments regularly.
 - Remove temporary or unnecessary assignments.
 - Use a separate test account for permission testing where possible.
-- Do not publish credentials, tenant-specific identifiers, or authentication secrets in screenshots.
 
 ### Assignment verification is not permission testing
 
