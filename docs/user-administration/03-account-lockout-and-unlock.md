@@ -22,7 +22,7 @@ The exercise simulates a common Help Desk support scenario:
 | Component | Configuration |
 |---|---|
 | Domain Controller | DC01 |
-| Client | CLIENT01-NEW |
+| Client | CLIENT01 |
 | Operating System | Windows Server 2025 / Windows 11 |
 | Domain | corp.test |
 | Test Account | testuser01 |
@@ -198,7 +198,7 @@ The lockout duration is ten minutes.
 
 ## 5. Sign In Using the Test Account
 
-**Execution Location:** CLIENT01-NEW
+**Execution Location:** CLIENT01
 
 The dedicated test account was used to perform the authentication test.
 
@@ -240,7 +240,7 @@ This confirmed that the client was using the intended domain account.
 
 An intentional authentication failure was performed using the dedicated test account.
 
-**Execution Location:** CLIENT01-NEW
+**Execution Location:** CLIENT01
 
 **Test Account:** CORP\testuser01
 
@@ -391,7 +391,7 @@ This confirmed that the account had been successfully unlocked.
 
 ## 9. Verify Successful Sign-In After Unlocking
 
-**Execution Location:** CLIENT01-NEW
+**Execution Location:** CLIENT01
 
 The test account was used to sign in again.
 
