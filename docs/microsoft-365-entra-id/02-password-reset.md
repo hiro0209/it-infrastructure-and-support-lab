@@ -73,9 +73,22 @@ To open the user account that requires a password reset.
 - James Smith was able to proceed through sign-in using the temporary password.
 - The sign-in flow displayed a prompt to create a new password.
 
+Screenshot:
+
 <img width="2559" height="1204" alt="image" src="https://github.com/user-attachments/assets/1bbce326-90c8-4af8-abe0-007c714c6817" />
+
+Screenshot:
+
 <img width="331" height="306" alt="image" src="https://github.com/user-attachments/assets/653abb0d-4cb7-4e28-b4ec-2154c085ab91" />
+
+
+Screenshot:
+
 <img width="660" height="613" alt="image" src="https://github.com/user-attachments/assets/d4f5c762-7708-4796-afac-23f7d3d9435a" />
+
+
+Screenshot:
+
 <img width="658" height="505" alt="image" src="https://github.com/user-attachments/assets/ab06842a-6733-4a9c-aa0a-04d3eebde22a" />
 
 
