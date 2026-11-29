@@ -14,7 +14,7 @@ After changing the account status, the `net user` command is used to verify whet
 |---|---|
 | Server OS | Windows Server 2025 |
 | Domain Controller | DC01 |
-| Client Computer | CLIENT01-NEW |
+| Client Computer | CLIENT01 |
 | Domain Name | corp.test |
 | Test Account | testuser01 |
 | Management Tool | Active Directory Users and Computers (ADUC) |
@@ -112,7 +112,7 @@ The screenshots show the disabled account in ADUC. The account icon displays a d
 
 After disabling the account through ADUC, Windows PowerShell was used to verify its account status.
 
-**Execution Location:** CLIENT01-NEW  
+**Execution Location:** CLIENT01  
 **Shell:** Windows PowerShell
 
 ### Command 1: Verify the Disabled Account
@@ -195,7 +195,7 @@ The screenshots show the account after it has been re-enabled.
 
 ### Command 1: Verify the Enabled Account
 
-**Execution Location:** CLIENT01-NEW  
+**Execution Location:** CLIENT01 
 **Shell:** Windows PowerShell
 
 ```powershell
