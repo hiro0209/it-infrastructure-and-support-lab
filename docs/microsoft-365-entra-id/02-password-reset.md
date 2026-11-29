@@ -17,7 +17,7 @@ The test user was **James Smith**. All results below are limited to actions that
 | License | Microsoft Entra ID Free |
 | Administrative account role | Global Administrator |
 | Test user | James Smith |
-| User principal name (UPN) | `j.smith@taikihironakagmail.onmicrosoft.com` |
+| User principal name (UPN) | `j.smith@[REDACTED]` |
 
 > Security note: The temporary password and the new password are deliberately excluded from this document. Never publish passwords, temporary credentials, or other secrets in GitHub screenshots or Markdown.
 
@@ -32,9 +32,11 @@ The test user was **James Smith**. All results below are limited to actions that
 **Purpose:**  
 To open the user account that requires a password reset.
 
-<img width="2553" height="754" alt="image" src="https://github.com/user-attachments/assets/47b45b4f-c5f4-4aaa-9788-6b6bd966fd77" />
-<img width="1665" height="1152" alt="image" src="https://github.com/user-attachments/assets/1d84ce2d-d2c1-41cd-bf20-540251357b2b" />
-<img width="2545" height="1350" alt="image" src="https://github.com/user-attachments/assets/cd41efb5-93eb-40a7-81f9-2459d3f5f9a0" />
+<img width="1159" height="344" alt="image" src="https://github.com/user-attachments/assets/d7a55e7f-f977-413e-977e-1a47e6b319a5" />
+
+<img width="759" height="524" alt="image" src="https://github.com/user-attachments/assets/e5de64bd-7375-4753-b8cf-941c7a02b241" />
+
+<img width="1052" height="560" alt="image" src="https://github.com/user-attachments/assets/7eb3f314-5ba7-4472-a0f3-bcc5b12e4da9" />
 
 
 ### Step 2. Run the password reset action
