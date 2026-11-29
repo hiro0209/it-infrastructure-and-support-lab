@@ -263,7 +263,7 @@ Disabling an account prevents the user from initiating new sign-ins. It should n
 
 The account was re-enabled. The checkbox was selected after saving.
 
-<img width="2157" height="1084" alt="image" src="https://github.com/user-attachments/assets/487ba49f-c654-4fdb-a1f1-c1a15fa7ffdf" />
+<img width="1081" height="545" alt="image" src="https://github.com/user-attachments/assets/4f64eb17-2e4f-4318-a8a5-2dd7470fb25b" />
 
 
 During this part of the exercise, the updated department value `IT Support` was also visible.
@@ -290,11 +290,21 @@ During this part of the exercise, the updated department value `IT Support` was 
 - The portal displayed a deletion notification.
 - James Smith disappeared from **All users** after the list was refreshed.
 
-<img width="2550" height="1399" alt="image" src="https://github.com/user-attachments/assets/e9298119-a459-4020-b81a-54db4bea54c8" />
-<img width="1663" height="1084" alt="image" src="https://github.com/user-attachments/assets/24b49c86-2def-4870-b5f3-06398f45e336" />
-<img width="2151" height="1342" alt="image" src="https://github.com/user-attachments/assets/6470779c-428d-4f84-b33e-70568641b99e" />
-<img width="2548" height="1399" alt="image" src="https://github.com/user-attachments/assets/58b677e8-cb59-45f2-8caa-d669fd12ef93" />
-<img width="2157" height="733" alt="image" src="https://github.com/user-attachments/assets/b5b3c264-3672-4f29-96c0-b7f630af044f" />
+<img width="1057" height="581" alt="image" src="https://github.com/user-attachments/assets/75ff3738-4874-49d9-8081-d40016949b4c" />
+
+
+<img width="833" height="542" alt="image" src="https://github.com/user-attachments/assets/f1c0ea40-5c91-41df-9c62-14fceb9643e9" />
+
+
+
+<img width="889" height="554" alt="image" src="https://github.com/user-attachments/assets/928d7c68-fcce-43b6-a2fb-b4fa093bffb4" />
+
+
+<img width="1055" height="581" alt="image" src="https://github.com/user-attachments/assets/40b01210-e170-44c7-ab7a-a9cfa0f50566" />
+
+
+<img width="1186" height="404" alt="image" src="https://github.com/user-attachments/assets/fc513417-b932-491e-aed0-c21357fe3808" />
+
 
 ### Step 12. Locate the deleted user
 
@@ -309,7 +319,8 @@ James Smith appeared in **Deleted users** after deletion.
 
 Microsoft Entra ID uses a soft-delete process for ordinary user deletion. A deleted user is retained in the deleted users state for a limited recovery period rather than being immediately and permanently removed. The standard recovery period is 30 days.
 
-<img width="2158" height="754" alt="image" src="https://github.com/user-attachments/assets/e0cb1871-7005-4b14-9aca-56c4da81d407" />
+
+<img width="1186" height="415" alt="image" src="https://github.com/user-attachments/assets/e3c6a4f5-2840-4d69-a87d-3d6516613b2d" />
 
 
 ### Step 13. Restore the deleted user
@@ -327,9 +338,14 @@ Microsoft Entra ID uses a soft-delete process for ordinary user deletion. A dele
 - The portal displayed a successful restoration notification.
 - James Smith disappeared from **Deleted users** after the list was refreshed.
 
-<img width="1113" height="754" alt="image" src="https://github.com/user-attachments/assets/24d4e947-37bc-40d3-b413-af997cba6cb5" />
-<img width="1017" height="720" alt="image" src="https://github.com/user-attachments/assets/9d20fdea-768b-472f-bf78-187318f18896" />
-<img width="2157" height="739" alt="image" src="https://github.com/user-attachments/assets/eadcf410-0085-4e8d-ab26-4b9e9b214899" />
+<img width="815" height="554" alt="image" src="https://github.com/user-attachments/assets/c1a117ca-2f0a-4de6-93fe-b831d2487a81" />
+
+<img width="744" height="527" alt="image" src="https://github.com/user-attachments/assets/185e90a8-4c0d-4f61-88b9-441f47072045" />
+
+
+<img width="1184" height="406" alt="image" src="https://github.com/user-attachments/assets/560bd83b-ada0-463c-a32a-d49217c01a74" />
+
+
 <img width="2154" height="723" alt="image" src="https://github.com/user-attachments/assets/8afd8f77-d26a-4594-abbb-ff66f913acba" />
 
 
@@ -343,7 +359,8 @@ Microsoft Entra ID uses a soft-delete process for ordinary user deletion. A dele
 
 James Smith appeared again in **All users**. This confirmed that the user restoration operation completed successfully.
 
-<img width="2158" height="729" alt="image" src="https://github.com/user-attachments/assets/982c1389-721e-44bc-9f44-65a08110b5fd" />
+
+<img width="1186" height="400" alt="image" src="https://github.com/user-attachments/assets/071f2d13-88df-4a16-b1f5-1d710adab886" />
 
 
 ## 8. Final Results
