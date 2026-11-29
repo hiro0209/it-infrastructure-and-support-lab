@@ -2,7 +2,7 @@
 
 ## 1. Overview
 
-This document describes the troubleshooting process used to establish network connectivity between a Windows Server 2025 Domain Controller (DC01) and a Windows 11 client (CLIENT01-NEW) in a VirtualBox Host-only network.
+This document describes the troubleshooting process used to establish network connectivity between a Windows Server 2025 Domain Controller (DC01) and a Windows 11 client (CLIENT01) in a VirtualBox Host-only network.
 
 The troubleshooting process included:
 
@@ -18,7 +18,7 @@ The troubleshooting process included:
 | Device | Operating System | IP Address | Network |
 |---|---|---|---|
 | DC01 | Windows Server 2025 | `192.168.56.10` | Host-only |
-| CLIENT01-NEW | Windows 11 | `192.168.56.105` | Host-only |
+| CLIENT01 | Windows 11 | `192.168.56.105` | Host-only |
 
 **Domain:** `corp.test`
 
@@ -26,12 +26,12 @@ Both virtual machines were connected to the same VirtualBox Host-only network.
 
 ## 3. Initial Problem
 
-Initially, ICMP connectivity between DC01 and CLIENT01-NEW was unsuccessful.
+Initially, ICMP connectivity between DC01 and CLIENT01 was unsuccessful.
 
 The following tests were performed:
 
-- CLIENT01-NEW → DC01: Ping failed
-- DC01 → CLIENT01-NEW: Ping failed
+- CLIENT01 → DC01: Ping failed
+- DC01 → CLIENT01: Ping failed
 
 The objective was to identify whether the issue was related to IP configuration, ARP resolution, routing, or Windows Defender Firewall.
 
@@ -39,7 +39,7 @@ The objective was to identify whether the issue was related to IP configuration,
 
 ### Step 1. Verify IP Configuration
 
-**Execution location:** DC01 and CLIENT01-NEW
+**Execution location:** DC01 and CLIENT01
 
 **Command:**
 
@@ -63,7 +63,7 @@ To confirm that both machines had the expected IP addresses and were connected t
 **Result:**
 
 - DC01: `192.168.56.10`
-- CLIENT01-NEW: `192.168.56.105`
+- CLIENT01: `192.168.56.105`
 
 Both machines had IP addresses in the `192.168.56.0` network.
 
@@ -83,11 +83,11 @@ Displays the ARP cache, which maps IPv4 addresses to MAC addresses.
 
 **Why this command was used:**
 
-To check whether DC01 had learned the MAC address of CLIENT01-NEW through ARP resolution.
+To check whether DC01 had learned the MAC address of CLIENT01 through ARP resolution.
 
 **Result:**
 
-An ARP entry for CLIENT01-NEW was present in the ARP table.
+An ARP entry for CLIENT01 was present in the ARP table.
 
 The MAC address was:
 
@@ -95,7 +95,7 @@ The MAC address was:
 08-00-27-79-4B-5E
 ```
 
-This indicated that DC01 had an ARP mapping for CLIENT01-NEW.
+This indicated that DC01 had an ARP mapping for CLIENT01.
 
 ### Step 3. Check Neighbor State
 
@@ -113,7 +113,7 @@ Displays neighbor information for the specified IP address, including its MAC ad
 
 **Why this command was used:**
 
-To verify whether DC01 had a valid neighbor entry for CLIENT01-NEW.
+To verify whether DC01 had a valid neighbor entry for CLIENT01.
 
 **Result:**
 
@@ -167,7 +167,7 @@ This confirmed that the `192.168.56.0` network was directly connected to DC01.
 
 ### Step 5. Check Windows Network Profile
 
-**Execution location:** DC01 and CLIENT01-NEW
+**Execution location:** DC01 and CLIENT01
 
 **Command:**
 
@@ -203,7 +203,7 @@ Therefore, the Domain profile was applicable to the network connection.
 
 ### Step 6. Investigate Windows Defender Firewall
 
-**Execution location:** CLIENT01-NEW
+**Execution location:** CLIENT01
 
 **GUI navigation:**
 
@@ -248,7 +248,7 @@ The active network profile was `DomainAuthenticated`, so the Domain profile need
 
 ### Step 7. Enable the ICMPv4 Inbound Firewall Rule
 
-**Execution location:** CLIENT01-NEW
+**Execution location:** CLIENT01
 
 **Actions:**
 
@@ -269,7 +269,7 @@ To allow incoming ICMPv4 Echo Request packets on the Domain network profile.
 
 **Why this change was necessary:**
 
-CLIENT01-NEW was using the `DomainAuthenticated` network profile.
+CLIENT01 was using the `DomainAuthenticated` network profile.
 
 The required inbound firewall rule was disabled, meaning that incoming ICMPv4 Echo Request traffic was not being permitted by this rule.
 
@@ -279,7 +279,7 @@ Enabling the rule allowed the firewall to apply its Allow action to matching inc
 
 **Execution location:** Both machines
 
-**Command from CLIENT01-NEW:**
+**Command from CLIENT01:**
 
 ```powershell
 ping 192.168.56.10
@@ -287,7 +287,7 @@ ping 192.168.56.10
 
 **Purpose:**
 
-Tests ICMP connectivity from CLIENT01-NEW to DC01.
+Tests ICMP connectivity from CLIENT01 to DC01.
 
 **Command from DC01:**
 
@@ -297,7 +297,7 @@ ping 192.168.56.105
 
 **Purpose:**
 
-Tests ICMP connectivity from DC01 to CLIENT01-NEW.
+Tests ICMP connectivity from DC01 to CLIENT01.
 
 **Result:**
 
@@ -305,14 +305,14 @@ Both directions were successful.
 
 | Source | Destination | Result |
 |---|---|---|
-| CLIENT01-NEW | DC01 | Successful |
-| DC01 | CLIENT01-NEW | Successful |
+| CLIENT01 | DC01 | Successful |
+| DC01 | CLIENT01 | Successful |
 
 Network connectivity between the two virtual machines was established.
 
 ## 5. Final Results
 
-The troubleshooting process successfully established network connectivity between DC01 and CLIENT01-NEW.
+The troubleshooting process successfully established network connectivity between DC01 and CLIENT01.
 
 | Area | Final Result |
 |---|---|
@@ -352,20 +352,20 @@ File and Printer Sharing (Echo Request - ICMPv4-In)
 
 Inbound means traffic entering the local machine.
 
-When DC01 sends a Ping request to CLIENT01-NEW, CLIENT01-NEW receives an ICMPv4 Echo Request.
+When DC01 sends a Ping request to CLIENT01, CLIENT01 receives an ICMPv4 Echo Request.
 
-Therefore, the inbound firewall rule on CLIENT01-NEW is relevant to allowing that request.
+Therefore, the inbound firewall rule on CLIENT01 is relevant to allowing that request.
 
 ---
 
 ## 7. Conclusion
 
-The initial connectivity issue was resolved by enabling the Domain profile's ICMPv4 inbound firewall rule on CLIENT01-NEW.
+The initial connectivity issue was resolved by enabling the Domain profile's ICMPv4 inbound firewall rule on CLIENT01.
 
 The `Enabled` checkbox had initially been unchecked, even though the rule's action was configured as `Allow`.
 
 After enabling the rule and applying the Domain profile, Ping communication was successful in both directions.
 
-Wireshark and Npcap were then installed on CLIENT01-NEW, allowing network traffic to be captured directly from its Host-only Ethernet adapter.
+Wireshark and Npcap were then installed on CLIENT01, allowing network traffic to be captured directly from its Host-only Ethernet adapter.
 
 This completed the network connectivity troubleshooting stage and prepared the lab environment for further Kerberos packet analysis.
