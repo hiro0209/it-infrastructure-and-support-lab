@@ -360,7 +360,7 @@ Microsoft Entra ID uses a soft-delete process for ordinary user deletion. A dele
 James Smith appeared again in **All users**. This confirmed that the user restoration operation completed successfully.
 
 
-<img width="1186" height="400" alt="image" src="https://github.com/user-attachments/assets/071f2d13-88df-4a16-b1f5-1d710adab886" />
+<img width="1187" height="399" alt="image" src="https://github.com/user-attachments/assets/727f5a03-e412-46ea-933c-618ea1c26171" />
 
 
 ## 8. Final Results
