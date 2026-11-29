@@ -4,7 +4,7 @@
 
 This document records the time synchronization work completed in the Windows Server 2025 Active Directory lab.
 
-The goal was to make DC01 obtain time from an external NTP source and then confirm that CLIENT01-NEW followed the Active Directory domain time hierarchy.
+The goal was to make DC01 obtain time from an external NTP source and then confirm that CLIENT01 followed the Active Directory domain time hierarchy.
 
 This is the implementation record: it focuses on the actual lab topology, commands, configuration changes, troubleshooting decisions, and observed results. For the protocol concepts behind NTP, see [NTP Fundamentals](https://github.com/hiro0209/network-engineering-notes/blob/main/03-application/ntp/01-ntp-fundamentals.md).
 
@@ -13,9 +13,9 @@ This is the implementation record: it focuses on the actual lab topology, comman
 - Identify the initial time source used by DC01.
 - Provide DC01 with a network path to an external NTP server.
 - Configure the Windows Time service on DC01.
-- Confirm that CLIENT01-NEW uses the domain time hierarchy.
+- Confirm that CLIENT01 uses the domain time hierarchy.
 - Investigate the client's large reported clock offset.
-- Measure the final time difference between CLIENT01-NEW and DC01.
+- Measure the final time difference between CLIENT01 and DC01.
 
 ## 3. Lab Environment
 
@@ -28,7 +28,7 @@ This is the implementation record: it focuses on the actual lab topology, comman
 | NetBIOS domain name | `CORP` |
 | DC01 Host-only address | `192.168.56.10` |
 | DC01 NAT address | `10.0.3.15` |
-| Domain Client | CLIENT01-NEW |
+| Domain Client | CLIENT01 |
 | Client OS | Windows 11 Enterprise Evaluation |
 | Client address | `192.168.56.105` |
 | Client DNS server | `192.168.56.10` |
@@ -41,10 +41,10 @@ DC01 uses two virtual network adapters:
 
 | Adapter | VirtualBox mode | Purpose |
 |---|---|---|
-| Adapter 1 | Host-only | Private communication between DC01 and CLIENT01-NEW |
+| Adapter 1 | Host-only | Private communication between DC01 and CLIENT01 |
 | Adapter 2 | NAT | Outbound connectivity from DC01 to the external NTP service |
 
-CLIENT01-NEW remains connected to the Host-only network. The NAT adapter was added to DC01 without replacing its existing Host-only adapter.
+CLIENT01 remains connected to the Host-only network. The NAT adapter was added to DC01 without replacing its existing Host-only adapter.
 
 ## 4. Initial Diagnosis on DC01
 
@@ -279,11 +279,11 @@ Get-ADDomain | Select-Object PDCEmulator
 
 **Result note:** The command was requested during troubleshooting, but its output was not captured in the available session record.
 
-## 7. Diagnose and Synchronize CLIENT01-NEW
+## 7. Diagnose and Synchronize CLIENT01
 
 ### 7.1 Check the Client Time Configuration
 
-**VM:** CLIENT01-NEW
+**VM:** CLIENT01
 
 **Command:**
 
@@ -304,7 +304,7 @@ NtpServer : time.windows.com,0x9
 
 ### 7.2 Check the Client's Selected Time Source
 
-**VM:** CLIENT01-NEW
+**VM:** CLIENT01
 
 **Command:**
 
@@ -324,7 +324,7 @@ dc01.corp.test
 
 ### 7.3 Review Windows Time Events
 
-**VM:** CLIENT01-NEW
+**VM:** CLIENT01
 
 **Command:**
 
@@ -359,7 +359,7 @@ Get-WinEvent -FilterHashtable @{ LogName = 'System'; ProviderName = 'Microsoft-W
 
 ### 7.4 Review the Client Time Configuration and Status
 
-**VM:** CLIENT01-NEW
+**VM:** CLIENT01
 
 **Commands used during diagnosis:**
 
@@ -385,7 +385,7 @@ A later check reportedly showed the stratum changing from 0 to 2 without a manua
 
 ### 7.5 Request Client Synchronization
 
-**VM:** CLIENT01-NEW
+**VM:** CLIENT01
 
 **Command:**
 
@@ -421,9 +421,9 @@ Get-TimeZone
 
 ## 9. Final Offset Measurement
 
-### 9.1 Measure CLIENT01-NEW Against DC01
+### 9.1 Measure CLIENT01 Against DC01
 
-**VM:** CLIENT01-NEW
+**VM:** CLIENT01
 
 **Command:**
 
@@ -488,7 +488,7 @@ w32tm /query /source
 w32tm /query /status
 ```
 
-**VM: CLIENT01-NEW**
+**VM: CLIENT01**
 
 ```powershell
 w32tm /query /source
@@ -501,6 +501,6 @@ These outputs establish the PDC Emulator role, selected time sources, stratum, a
 
 DC01 initially used `Local CMOS Clock` and did not have an external route through its Host-only adapter. After a NAT adapter was added, DC01 could resolve and measure the external NTP peer. The Windows Time service was configured with `time.cloudflare.com`, and the client was observed using `dc01.corp.test` as its time source with `NT5DS` configured.
 
-The final measurement between CLIENT01-NEW and DC01 was approximately 1–3 seconds. This provides a useful baseline before analyzing Kerberos authentication traffic in Wireshark.
+The final measurement between CLIENT01 and DC01 was approximately 1–3 seconds. This provides a useful baseline before analyzing Kerberos authentication traffic in Wireshark.
 
 The remaining verification items are the captured PDC Emulator role and the complete final `w32tm /query /status` output from both machines.
