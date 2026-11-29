@@ -57,7 +57,9 @@ To open the user account that requires a password reset.
 - Do not include the temporary password in screenshots, terminal output, or public repository content.
 
 <img width="1140" height="820" alt="image" src="https://github.com/user-attachments/assets/1df7be5f-e11b-40cc-b17e-f154cd115745" />
-<img width="2548" height="1351" alt="image" src="https://github.com/user-attachments/assets/5204ad92-9d23-435d-ace4-751ea8556082" />
+
+<img width="1054" height="559" alt="image" src="https://github.com/user-attachments/assets/70eb2ab7-34e5-4a85-9d21-06d18d6c3bb0" />
+
 <img width="227" height="195" alt="image" src="https://github.com/user-attachments/assets/222fe679-10bd-4d4e-b11f-feecc8c4f77d" />
 
 
@@ -86,12 +88,12 @@ Screenshot:
 
 Screenshot:
 
-<img width="660" height="613" alt="image" src="https://github.com/user-attachments/assets/d4f5c762-7708-4796-afac-23f7d3d9435a" />
+<img width="614" height="574" alt="image" src="https://github.com/user-attachments/assets/60b80ee3-b6ab-48af-aa62-7759a883bd8e" />
 
 
 Screenshot:
 
-<img width="658" height="505" alt="image" src="https://github.com/user-attachments/assets/ab06842a-6733-4a9c-aa0a-04d3eebde22a" />
+<img width="614" height="471" alt="image" src="https://github.com/user-attachments/assets/05e6df59-3bec-4c71-9549-d59069b3772f" />
 
 
 ### Step 4. Change the temporary password
@@ -108,8 +110,9 @@ Screenshot:
 
 > The temporary password and the replacement password are not recorded in this repository.
 
-<img width="660" height="688" alt="image" src="https://github.com/user-attachments/assets/e5a94cd9-5992-43de-b7c6-b77e3335eae9" />
-<img width="2550" height="1408" alt="image" src="https://github.com/user-attachments/assets/4a2be15f-1b25-4100-93a6-c47f5e696978" />
+<img width="508" height="532" alt="image" src="https://github.com/user-attachments/assets/dba01dc0-5650-4ea2-add4-ce9219444360" />
+
+<img width="1049" height="577" alt="image" src="https://github.com/user-attachments/assets/37f60649-0dac-4b19-9e00-c7b7b42b5ea4" />
 
 
 ## 5. Verification Summary
