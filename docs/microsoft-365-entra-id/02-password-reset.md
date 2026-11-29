@@ -1,4 +1,4 @@
-# 02 — Password Reset
+# Password Reset
 
 ## 1. Overview
 
