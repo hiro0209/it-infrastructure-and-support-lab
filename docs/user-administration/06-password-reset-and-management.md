@@ -11,7 +11,7 @@ This simulates a common Help Desk scenario in which an employee forgets their pa
 | Item | Value |
 |---|---|
 | Domain Controller | DC01 |
-| Client Machine | CLIENT01-NEW |
+| Client Machine | CLIENT01 |
 | Domain | corp.test |
 | Test User | testuser01 |
 | Management Tool | Active Directory Users and Computers (ADUC) |
@@ -98,7 +98,7 @@ Confirm that the previous password cannot authenticate after the administrator r
 
 ### Execution Location
 
-**CLIENT01-NEW – Windows 11**
+**CLIENT01 – Windows 11**
 
 ### Procedure
 
@@ -137,7 +137,7 @@ Verify that the user is required to change the temporary password before accessi
 
 ### Execution Location
 
-**CLIENT01-NEW – Windows 11**
+**CLIENT01 – Windows 11**
 
 ### Procedure
 
@@ -222,7 +222,7 @@ The active account can be verified using PowerShell.
 
 ### Execution Location
 
-**CLIENT01-NEW – PowerShell**
+**CLIENT01 – PowerShell**
 
 ### Command
 
