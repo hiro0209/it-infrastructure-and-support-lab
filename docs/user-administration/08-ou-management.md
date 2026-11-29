@@ -11,7 +11,7 @@ It also introduces the optional **Protect object from accidental deletion** sett
 | Component | Configuration |
 |---|---|
 | Domain Controller | DC01 |
-| Client Machine | CLIENT01-NEW |
+| Client Machine | CLIENT01 |
 | Operating System | Windows Server 2025 / Windows 11 |
 | Domain | corp.test |
 | Test User | testuser01 |
