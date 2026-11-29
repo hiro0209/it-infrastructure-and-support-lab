@@ -21,7 +21,7 @@ The objectives were to:
 | Operating System | Windows Server 2025 |
 | Domain Name | corp.test |
 | DC IP Address | 192.168.56.10 |
-| Client Computer | CLIENT01-NEW |
+| Client Computer | CLIENT01 |
 | Client OS | Windows 11 |
 | Client IP Address | 192.168.56.105 |
 | Test User | testuser01 |
