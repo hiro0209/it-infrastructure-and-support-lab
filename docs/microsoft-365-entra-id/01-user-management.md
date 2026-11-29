@@ -33,10 +33,11 @@ All procedures and results below are based on actions performed in the lab.
 **Purpose:**  
 To create a standard internal user account for a new employee.
 
-<img width="2545" height="1396" alt="image" src="https://github.com/user-attachments/assets/965c1e8d-d391-4f86-b8f0-beabff90867e" />
+
+<img width="1010" height="554" alt="image" src="https://github.com/user-attachments/assets/93b262e6-fed4-4981-8b33-d5ab75879e8d" />
 
 
-<img width="2154" height="748" alt="image" src="https://github.com/user-attachments/assets/08495f17-0635-46f2-a249-65338ccbf3e1" />
+<img width="668" height="232" alt="image" src="https://github.com/user-attachments/assets/a54cd3f1-263e-4577-b392-98b7b64ae2a4" />
 
 
 ### Step 2. Configure the user's identity
@@ -45,7 +46,7 @@ The following values were entered:
 
 | Field | Value / Configuration |
 |---|---|
-| User principal name (UPN) | `j.smith@taikihironakagmail.onmicrosoft.com` |
+| User principal name (UPN) | `j.smith@[REDACTED]` |
 | Mail nickname | Automatically derived from the UPN |
 | Display name | `James Smith` |
 | Password | Auto-generate password |
@@ -62,10 +63,10 @@ The following values were entered:
 > Security note: Never publish generated passwords, temporary credentials, or other secrets in a public GitHub repository.
 
 
-<img width="2551" height="1405" alt="image" src="https://github.com/user-attachments/assets/ed2eeda8-ad1c-432d-8d31-0c3da6b3d7b7" />
+<img width="791" height="440" alt="image" src="https://github.com/user-attachments/assets/042b8fc2-ffce-4757-8a79-522b2de2a7e6" />
 
 
-<img width="2545" height="1402" alt="image" src="https://github.com/user-attachments/assets/94361217-57ec-42b5-bdb1-6786490e608b" />
+<img width="791" height="436" alt="image" src="https://github.com/user-attachments/assets/91747172-2693-4baf-abbb-420d7f5216fa" />
 
 
 
@@ -146,10 +147,15 @@ The entered settings were reviewed, and **Create** was selected.
 
 The refresh option was available from the ellipsis (**…**) menu at the top of the user list. Refreshing the list updated the displayed user records.
 
-<img width="853" height="1338" alt="image" src="https://github.com/user-attachments/assets/c23af8f4-f783-4210-bee6-31cb9cf6e2ef" />
-<img width="2554" height="1405" alt="image" src="https://github.com/user-attachments/assets/4f9963c6-27c1-4122-b938-112d91550040" />
-<img width="2154" height="727" alt="image" src="https://github.com/user-attachments/assets/6d4efbc6-43fe-4312-b935-2c720a59cce2" />
-<img width="2154" height="721" alt="image" src="https://github.com/user-attachments/assets/3c5c0fcc-0955-4863-87c2-ae907d466074" />
+<img width="410" height="591" alt="image" src="https://github.com/user-attachments/assets/159dc74e-afa7-447b-8e3b-27a8c425c124" />
+
+<img width="1012" height="559" alt="image" src="https://github.com/user-attachments/assets/0771c111-7894-4093-b6ea-e0c94706d779" />
+
+
+<img width="1112" height="375" alt="image" src="https://github.com/user-attachments/assets/30dc0e37-ea05-4cd9-95a2-7b67e938b1c4" />
+
+
+<img width="1111" height="373" alt="image" src="https://github.com/user-attachments/assets/3e8674c1-09fd-4b07-a59e-36aa87d00c7f" />
 
 
 ## 4. Verify User Details
@@ -172,8 +178,12 @@ The **Properties** page was opened to check the profile information entered duri
 **Result:**  
 The user details were available in the user properties page.
 
-<img width="2545" height="1401" alt="image" src="https://github.com/user-attachments/assets/7f7f544a-8be1-4541-9ccd-f46cae119eb0" />
-<img width="1722" height="1341" alt="image" src="https://github.com/user-attachments/assets/171c629d-fc27-409e-abc5-0dc1dfe388d2" />
+<img width="1054" height="581" alt="image" src="https://github.com/user-attachments/assets/aa77b4c1-ed67-4417-960d-67b8d9b2c3cc" />
+
+
+<img width="715" height="557" alt="image" src="https://github.com/user-attachments/assets/ea319bdd-0ad8-41d9-ba1a-885176a2e66b" />
+
+
 <img width="1701" height="562" alt="image" src="https://github.com/user-attachments/assets/5df47c02-c1e9-4c6b-abcb-2e6f5f39d3b9" />
 
 
@@ -228,9 +238,15 @@ The checkbox remained cleared after saving and checking the setting again. The a
 
 Disabling an account prevents the user from initiating new sign-ins. It should not be treated as a guarantee that all existing sessions or access tokens have been immediately revoked. Session revocation is a separate administrative action when required.
 
-<img width="1663" height="1080" alt="image" src="https://github.com/user-attachments/assets/0e31e3e8-5d1c-4c83-a421-18d8ca469f36" />
+<img width="833" height="542" alt="image" src="https://github.com/user-attachments/assets/6b6b753b-f295-4a73-bcf9-56cd34daab02" />
+
+
+
 <img width="1134" height="553" alt="image" src="https://github.com/user-attachments/assets/96176c40-7108-40f8-8611-77c4b91bc378" />
+
 <img width="1125" height="1342" alt="image" src="https://github.com/user-attachments/assets/a80b48dc-5eeb-4b04-806a-1439b080ba37" />
+
+
 <img width="1125" height="1342" alt="image" src="https://github.com/user-attachments/assets/11a15a9d-a7d7-47a0-b007-b5d6433704bc" />
 
 
