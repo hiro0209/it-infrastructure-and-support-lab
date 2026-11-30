@@ -54,11 +54,13 @@ Understand administrative roles and the principle of least privilege.
 
 Review authentication-method policies and Security Defaults, register Microsoft Authenticator, and investigate authentication events and sign-in diagnostics.
 
-[View MFA Lab Documentation](./05-mfa.md)
+[View MFA Lab Documentation](./05-multifactor-authentication.md)
 
 ### 6. Sign-in Logs and Troubleshooting
 
-Review sign-in logs and investigate authentication failures. Sign-in log investigation is also included in the MFA exercise where relevant.
+Review interactive sign-in logs, investigate authentication errors, compare event details with sign-in diagnostics, and identify appropriate first-line Help Desk actions.
+
+[View Sign-in Logs Troubleshooting Documentation](./06-sign-in-logs-troubleshooting.md)
 
 ## Documentation Principles
 
