@@ -79,7 +79,7 @@ The **Authentication requirement** field (for example, Single-factor authenticat
 
 The event explicitly reports that the account password was expired and that the login or session was ended. This is different from a user simply entering an incorrect password.
 
-The log does not identify the tenant's password-expiration interval or the exact policy setting that caused the password to be considered expired. Do not assume a particular number of days from this event alone.
+The log does not identify the tenant's password-expiration interval or the exact policy setting that caused the password to be considered expired.
 
 **Help Desk response**
 
@@ -89,9 +89,11 @@ The log does not identify the tenant's password-expiration interval or the exact
 4. Ask the user to sign in again with the updated password.
 5. Check the subsequent sign-in event to confirm whether access succeeded.
 
-**Evidence**
+**Screenshot**
 
-<!-- Add screenshot: 50055-sign-in-basic-info.png -->
+<img width="608" height="586" alt="image" src="https://github.com/user-attachments/assets/7efe28f9-e50d-433e-86df-62bce25474e2" />
+
+
 
 ---
 
@@ -137,12 +139,11 @@ The diagnostic's 14-day statement is recorded as the explanation shown during th
 
 **Evidence**
 
-<!-- Add screenshots:
-50072-sign-in-basic-info.png
-50072-authentication-details.png
-50072-sign-in-diagnostic.png
-50072-second-sign-in-attempt.png
--->
+<img width="527" height="548" alt="image" src="https://github.com/user-attachments/assets/905093c9-9c08-4b9c-9128-8c3a84b8bd79" />
+<img width="638" height="214" alt="image" src="https://github.com/user-attachments/assets/5eff7f7f-6c9a-4dcc-8f57-e2a3767d8374" />
+<img width="884" height="550" alt="image" src="https://github.com/user-attachments/assets/0a1fa859-4433-401a-9de6-d789637de8cf" />
+<img width="1172" height="148" alt="image" src="https://github.com/user-attachments/assets/96aaff22-cc10-4bb8-b959-4b4339e8ac95" />
+
 
 ---
 
@@ -185,10 +186,12 @@ The Sign-in Diagnostic option was available, but no diagnostic result was captur
 
 **Evidence**
 
-<!-- Add screenshots:
-50126-first-sign-in-basic-info.png
-50126-second-sign-in-basic-info.png
--->
+<img width="553" height="581" alt="image" src="https://github.com/user-attachments/assets/5979c18c-281f-4203-ba95-39f16007be28" />
+
+<img width="886" height="550" alt="image" src="https://github.com/user-attachments/assets/309239a4-85e6-4169-99f9-7568e03ad4f8" />
+<img width="864" height="224" alt="image" src="https://github.com/user-attachments/assets/fe877f35-7ed3-49cf-b324-79ad80d2ef1c" />
+
+
 
 ---
 
@@ -227,7 +230,7 @@ During troubleshooting, the user also noted that navigating away from a page usi
 
 **Evidence**
 
-<!-- Add screenshot: 50140-sign-in-basic-info.png -->
+<img width="527" height="549" alt="image" src="https://github.com/user-attachments/assets/4bee68bb-dcfa-467e-968e-dc252fc3f925" />
 
 ---
 
@@ -270,7 +273,8 @@ The diagnostic's explanation says that Authenticator registration was required. 
 
 These are two different pieces of information within the same event. The individual mobile-app authentication step is recorded as successful, while the overall sign-in event is recorded as Interrupted with error 50203 and the diagnostic reports a registration requirement.
 
-In addition, the earlier MFA exercise documented that Microsoft Authenticator had been registered for the test user and that the registration-flow test succeeded. Therefore, the 50203 diagnostic's statement that the app was not registered does not align cleanly with the earlier registration evidence. The available records do not establish why the diagnostic reported this. Do not claim that registration was definitely missing or that the issue was resolved by re-registering.
+In addition, the earlier MFA exercise documented that Microsoft Authenticator had been registered for the test user and that the registration-flow test succeeded. Therefore, the 50203 diagnostic's statement that the app was not registered does not align cleanly with the earlier registration evidence. The available records do not establish why the diagnostic reported this.
+
 
 Two later Azure Portal events at 16:40:14 and 16:40:25 were recorded as **Success** with an MFA authentication requirement. They are separate sign-in records; the available evidence does not prove that they were the same session or that they were directly caused by a particular remediation.
 
@@ -284,11 +288,16 @@ Two later Azure Portal events at 16:40:14 and 16:40:25 were recorded as **Succes
 
 **Evidence**
 
-<!-- Add screenshots:
-50203-sign-in-basic-info.png
-50203-authentication-details.png
-50203-sign-in-diagnostic.png
--->
+<img width="548" height="575" alt="image" src="https://github.com/user-attachments/assets/e5799076-6e69-495e-974d-5a7e9a568376" />
+
+<img width="640" height="212" alt="image" src="https://github.com/user-attachments/assets/ea8a3aea-2793-415e-87c6-c955b63d859e" />
+
+<img width="922" height="575" alt="image" src="https://github.com/user-attachments/assets/9033e974-6ee6-415c-b92a-15a60ec6a511" />
+
+<img width="2041" height="981" alt="image" src="https://github.com/user-attachments/assets/0fa3afd5-481d-4959-91b1-d66c8f7822d3" />
+
+<img width="2038" height="934" alt="image" src="https://github.com/user-attachments/assets/fe2c9edf-24ef-43fc-a500-d08c5faba793" />
+
 
 ## 6. Consolidated Investigation Results
 
@@ -316,11 +325,11 @@ An individual authentication step can show **Succeeded** while the overall sign-
 
 The 50203 event in this lab is an example: the mobile app notification step showed success, while the overall event was interrupted and the diagnostic reported an Authenticator registration requirement.
 
-### 7.3 Security Defaults vs. Conditional Access
+### 7.3 Security Defaults & Conditional Access
 
 Security Defaults is a tenant-level baseline security configuration. Conditional Access is a separate policy capability with more granular conditions and controls. In this lab, the 50072 and 50203 diagnostics referenced Security Defaults; the 50203 diagnostic showed Conditional Access as not applied.
 
-### 7.4 Password expired vs. invalid credentials
+### 7.4 Password expired & invalid credentials
 
 - **50055:** the event explicitly says the password is expired.
 - **50126:** the submitted username or password did not validate.
@@ -367,5 +376,3 @@ This exercise provided practical experience reviewing Microsoft Entra interactiv
 The investigation distinguished password expiration (50055), MFA registration requirements (50072), invalid credentials (50126), the KMSI prompt (50140), and the Authenticator registration requirement reported by the 50203 diagnostic.
 
 A key lesson was to compare the overall sign-in status with the individual authentication steps and diagnostic results. In particular, the 50203 event contained evidence that did not fully align: the diagnostic reported an Authenticator registration requirement, while the mobile app notification step was recorded as successful and the earlier MFA exercise documented registration. The discrepancy was preserved rather than assuming an unverified cause or resolution.
-
-The workflow practiced here—identify the event, inspect its details, diagnose the failing or pending step, apply an appropriate support action, and verify with a new event—is directly relevant to first-line Help Desk and IT Support troubleshooting.
