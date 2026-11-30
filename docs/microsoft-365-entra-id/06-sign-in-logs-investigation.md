@@ -1,4 +1,4 @@
-# Sign-in Logs and Troubleshooting
+# Sign-in Logs and Investigation
 
 ## 1. Overview
 
