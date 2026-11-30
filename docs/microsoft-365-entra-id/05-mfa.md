@@ -70,8 +70,14 @@ The Microsoft Authenticator policy details showed:
 An enabled authentication-method policy makes that method available within its configured scope. It does not prove that an individual user has registered the method, nor does it mean that every sign-in will trigger an MFA challenge.
 
 **Screenshot evidence:**
-- Authentication methods policy overview.
-- Microsoft Authenticator policy details.
+
+<img width="1071" height="569" alt="image" src="https://github.com/user-attachments/assets/b636eef9-a909-41cf-a3d1-ee01846eed11" />
+
+
+<img width="2548" height="1293" alt="image" src="https://github.com/user-attachments/assets/b5d0b60c-1eb5-4d65-88b9-ee40450949c0" />
+
+
+
 
 ## 5. Security Defaults
 
@@ -103,7 +109,10 @@ Conditional Access requires Microsoft Entra ID Premium licensing (P1 or higher) 
 Security Defaults being enabled does not mean that every user is challenged for MFA at every sign-in. The actual requirement depends on the sign-in context and Microsoft's enforcement behavior.
 
 **Screenshot evidence:**
-- Security Defaults enabled status.
+
+<img width="1071" height="543" alt="image" src="https://github.com/user-attachments/assets/a1275e9a-d735-4349-b8eb-444ac590bd9e" />
+
+
 
 ## 6. Microsoft Authenticator Registration
 
@@ -119,7 +128,8 @@ Security Defaults being enabled does not mean that every user is challenged for 
 Before registration, Microsoft Authenticator was not listed as a registered method for the test user.
 
 **Screenshot evidence:**
-- Test user's Authentication methods page before registration.
+<img width="2547" height="1294" alt="image" src="https://github.com/user-attachments/assets/c15b04a8-538e-45ab-a0a7-fbe77806c6d5" />
+
 
 ### Step 4. Register Microsoft Authenticator
 
@@ -139,13 +149,20 @@ To associate Microsoft Authenticator with the test user's account and verify tha
 - The test authentication in the registration flow was completed successfully.
 - The Authentication methods page subsequently showed Microsoft Authenticator as registered.
 
-**Security note:**  
-A QR code or setup secret used during registration is a credential. It must not be included in a public portfolio screenshot.
-
 **Screenshot evidence:**
-- Registration completion screen (with any QR code or secret excluded).
-- Test authentication success screen.
-- Test user's Authentication methods page after registration.
+<img width="2547" height="1294" alt="image" src="https://github.com/user-attachments/assets/8ac5a0b3-7823-4c5e-9b98-5e0c587a5607" />
+<img width="975" height="578" alt="image" src="https://github.com/user-attachments/assets/9b63c229-216a-4b82-b982-9af6bb93ef45" />
+
+<img width="974" height="580" alt="image" src="https://github.com/user-attachments/assets/9e5164a4-2b2e-4c6e-b3c9-ee6e1983593f" />
+<img width="975" height="579" alt="image" src="https://github.com/user-attachments/assets/a5dc16b0-8a03-4b3b-9384-ea5684ba0ec7" />
+
+<img width="971" height="578" alt="image" src="https://github.com/user-attachments/assets/8caac4a7-aee8-4166-93ea-70bcf0694875" />
+<img width="974" height="578" alt="image" src="https://github.com/user-attachments/assets/c21d6074-aa83-4d99-97b4-c366ea9b683a" />
+
+<img width="973" height="580" alt="image" src="https://github.com/user-attachments/assets/7a71f403-9217-46bc-bf41-f2ae25525e26" />
+<img width="974" height="535" alt="image" src="https://github.com/user-attachments/assets/79a19a37-0419-4ffe-bedc-bc69dd06daa5" />
+<img width="973" height="533" alt="image" src="https://github.com/user-attachments/assets/0cad99cc-be32-4e5b-a0b3-93efa466ee5b" />
+
 
 ## 7. Notification Permission Check
 
@@ -162,7 +179,8 @@ Notifications were enabled for Microsoft Authenticator.
 This confirms the Android notification permission setting. It does not independently prove that a push notification was delivered, displayed, or approved during a later sign-in.
 
 **Screenshot evidence:**
-- Android notification permission settings showing notifications enabled.
+<img width="1220" height="2712" alt="image" src="https://github.com/user-attachments/assets/baa57da1-9100-423c-992e-6ee4c6f3eba3" />
+
 
 ## 8. Sign-in Logs Investigation
 
@@ -184,56 +202,20 @@ The following events were reviewed during the lab on 30 November 2026. Exact use
 | Event | Application | Status | Authentication requirement | Relevant detail |
 |---|---|---|---|---|
 | 16:11:29 | My Account Controls V2 | Success | Single-factor authentication | MFA requirement satisfied by claim in the token |
-| 16:39:14 | Azure Portal | Failure | Multifactor authentication | Error code 50133 |
-| 16:38:27 | My Profile | Success | Single-factor authentication | Not evidence of a fresh MFA challenge |
+
+
+**Screenshot evidence:**
+
+<img width="975" height="536" alt="image" src="https://github.com/user-attachments/assets/9dabdc2a-b5e3-4342-981c-80edec6a6daf" />
+
 
 **Interpretation:**
 
 - The My Account Controls V2 event reported that the MFA requirement was satisfied by a claim in the token. This indicates that Entra accepted an MFA claim already present in the token; it does **not** prove that a new Authenticator notification was approved during that specific sign-in.
-- The Azure Portal event showed that multifactor authentication was required, but the sign-in failed with error 50133. A requirement for MFA is not proof that MFA was successfully completed.
 - The My Profile success event was marked as single-factor authentication and therefore is not evidence of a fresh MFA challenge.
 
-### Verification limitation
 
-A successful interactive sign-in event whose **Authentication Details** explicitly shows a successful Microsoft Authenticator authentication step was not identified during this lab.
-
-Therefore, this portfolio does not claim that a fresh Authenticator MFA challenge was successfully completed and recorded in the Entra sign-in logs.
-
-## 9. Sign-in Diagnostic: Incorrect Credential
-
-### Step 7. Investigate a failed My Sign-ins attempt
-
-The Microsoft Entra sign-in diagnostic for a failed My Sign-ins event was reviewed.
-
-**Diagnostic summary:**
-
-- Application: My Sign-ins
-- Client application: Browser
-- Operating system: Windows 10
-- Device identity: No Device Identity
-- Attempts: 1 similar attempt from the same application and device within the past 48 hours
-- Diagnostic result: The password or other credential supplied was incorrect
-
-**Purpose:**  
-To interpret the diagnostic information associated with an unsuccessful sign-in and identify plausible causes.
-
-**Technical explanation:**
-
-The diagnostic described two broad possibilities:
-
-- A high number of repeated attempts from the same application and device may indicate that an application is repeatedly submitting an outdated stored password.
-- A low number of attempts may be consistent with a mistyped or forgotten password.
-
-Only one similar attempt was reported in this case. This makes a user input error a possible explanation, but the diagnostic does not establish the exact root cause.
-
-**Result:**
-
-The event was identified as an incorrect-credential failure. It was not an MFA failure and does not indicate whether Microsoft Authenticator was successfully used.
-
-**Privacy note:**  
-The diagnostic displayed an IP address and geographic location. These details are intentionally excluded from this public portfolio.
-
-## 10. Verification Summary
+## 9. Verification Summary
 
 | Verification item | Result |
 |---|---|
@@ -249,9 +231,9 @@ The diagnostic displayed an IP address and geographic location. These details ar
 | Reviewed interactive sign-in logs | Completed |
 | Identified a sign-in event where MFA was required | Completed |
 | Identified a successful fresh Authenticator MFA step in Authentication Details | Not verified |
-| Reviewed an incorrect-credential sign-in diagnostic | Completed |
 
-## 11. Troubleshooting Notes and Key Concepts
+
+## 10. Troubleshooting Notes and Key Concepts
 
 ### Authentication method availability vs. registration
 
@@ -272,9 +254,3 @@ An incorrect-credential diagnostic concerns the credentials submitted during sig
 ## 12. Conclusion
 
 In this lab, I reviewed Microsoft Entra authentication-method policies, confirmed that Security Defaults was enabled, registered Microsoft Authenticator for a test user, and successfully completed the test authentication in the registration flow.
-
-I also checked Android notification permissions, reviewed interactive sign-in logs, and used sign-in diagnostics to investigate an incorrect-credential failure.
-
-The log review demonstrated why it is important to distinguish between an MFA requirement, an MFA claim already present in a token, and a newly completed Authenticator challenge. Although MFA was required for one reviewed Azure Portal sign-in, that event failed. A successful fresh Authenticator step in the sign-in log's Authentication Details was not verified.
-
-The exercise was therefore completed with this limitation explicitly recorded. No unverified MFA success is claimed.
