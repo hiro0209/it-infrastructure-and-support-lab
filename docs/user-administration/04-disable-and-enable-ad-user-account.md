@@ -268,12 +268,6 @@ A disabled account remains disabled until an administrator enables it.
 
 A locked account may become unlocked automatically depending on the domain lockout policy.
 
-### ADUC Account Management
-
-Active Directory Users and Computers provides a graphical interface for managing user account states.
-
-Administrators can use it to disable and enable accounts without directly modifying directory attributes.
-
 ### Windows Command-Line Verification
 
 The `net user` command can retrieve domain account information.
