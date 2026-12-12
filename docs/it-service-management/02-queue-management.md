@@ -15,7 +15,10 @@ The purpose was to understand how to find requests, assign a ticket, review its 
 
 The Queue page displays work items and provides filters such as **Request type**, **Status**, **Assignee**, and **More filters**.
 
-![Queue page](./screenshots/02-queue-page.png)
+<img width="1051" height="576" alt="image" src="https://github.com/user-attachments/assets/6eb9aaf2-5426-4296-acc3-ed7571adbfbf" />
+
+<img width="1054" height="578" alt="image" src="https://github.com/user-attachments/assets/5c4e871e-b0fc-4e21-b287-53489fbfe5ba" />
+
 
 ## 3. Create a Practice Request
 
@@ -30,9 +33,14 @@ The Queue page displays work items and provides filters such as **Request type**
 | Summary | [PRACTICE] Unable to connect to Wi-Fi |
 | Description | I am unable to connect to the Wi-Fi network. I would like assistance troubleshooting the connection. |
 
-6. Click **Create**.
+6. Click **Create a request**.
 
-![Create request form](./screenshots/02-create-request-form.png)
+<img width="1052" height="577" alt="image" src="https://github.com/user-attachments/assets/562ff6cc-e56c-4033-bd7f-34f3347d38fe" />
+
+<img width="1001" height="563" alt="image" src="https://github.com/user-attachments/assets/3613fb7e-29e8-44f8-a976-0448074bb53c" />
+
+<img width="565" height="573" alt="image" src="https://github.com/user-attachments/assets/d5dab595-dbaa-45e6-b31e-7bb2a8285726" />
+
 
 ## 4. Review the Created Ticket
 
@@ -49,9 +57,14 @@ Initial ticket details:
 | Status | Waiting for support |
 | Priority | Medium |
 
-![Created request in Queue](./screenshots/02-created-request-in-queue.png)
+
+<img width="992" height="544" alt="image" src="https://github.com/user-attachments/assets/c6de7e8f-a962-4e0a-997b-5b0fda25ca1d" />
+
 
 Open **ISDL-1** from the Queue to view the ticket details.
+
+<img width="2544" height="1399" alt="image" src="https://github.com/user-attachments/assets/eec16eae-2654-42c2-bf2b-40345883b690" />
+
 
 ## 5. Assign the Ticket
 
@@ -62,6 +75,9 @@ After assignment, the Assignee was displayed as **Taiki Hironaka**.
 - **Assignee** identifies the person responsible for handling the request.
 - **Unassigned** means that no agent has been assigned yet.
 - Assigning a ticket does not automatically change its status.
+
+<img width="991" height="542" alt="image" src="https://github.com/user-attachments/assets/4e98f997-7cb6-49c5-8355-c50b0f32fff2" />
+
 
 ## 6. Review Priority
 
@@ -76,6 +92,9 @@ The available priority options in this Jira space were:
 The ticket priority was left as **Medium**.
 
 Priority should be selected based on the impact and urgency of the issue, following the service desk's rules. The practice ticket did not provide evidence that justified changing its priority.
+
+<img width="697" height="421" alt="image" src="https://github.com/user-attachments/assets/9848da3e-7c2f-4a0d-baef-f2ae8cd71f93" />
+
 
 ## 7. Review Status Transitions
 
@@ -94,7 +113,8 @@ The status was **not changed** during this exercise. It remained **Waiting for s
 
 Status represents the current stage of work. It is different from both Assignee and Priority.
 
-![Status options](./screenshots/02-ticket-status-options.png)
+<img width="496" height="483" alt="image" src="https://github.com/user-attachments/assets/692991b5-bff7-43a1-b3c2-6b046c08a48c" />
+
 
 ## 8. Add an Internal Note
 
@@ -106,7 +126,13 @@ Practice note:
 
 An internal note is intended for internal collaboration and should not contain information that is meant to be sent as a customer reply.
 
-![Internal note](./screenshots/02-internal-note.png)
+
+<img width="992" height="544" alt="image" src="https://github.com/user-attachments/assets/6db5c0e1-b987-4294-b83d-35e1a74d2b0c" />
+
+<img width="1255" height="552" alt="image" src="https://github.com/user-attachments/assets/af842436-2b37-4fbb-b54b-0bda0e7145f1" />
+
+<img width="1239" height="573" alt="image" src="https://github.com/user-attachments/assets/0255108a-e332-47ca-81cd-957a7aa86c6d" />
+
 
 ## 9. Reply to the Customer
 
@@ -125,7 +151,8 @@ Practice reply:
 
 Before posting, review the comment visibility setting. In this environment, the available options shown were **Visible to all users** and **Administrators**. Check the audience carefully before posting because a customer-facing reply and an internal note have different visibility.
 
-![Customer reply](./screenshots/02-customer-reply.png)
+<img width="960" height="566" alt="image" src="https://github.com/user-attachments/assets/d7a8ef55-46b2-4241-b85f-a9bc73bcd691" />
+
 
 ## 10. Verify the Ticket in the Queue
 
@@ -143,6 +170,9 @@ Final observed state:
 | Customer reply | Posted |
 
 The ticket remained in **Waiting for support** because no status transition was selected.
+
+<img width="2031" height="573" alt="image" src="https://github.com/user-attachments/assets/d568a030-8754-43df-88a0-87ac9f5285c9" />
+
 
 ## 11. Key Learning Outcomes
 
