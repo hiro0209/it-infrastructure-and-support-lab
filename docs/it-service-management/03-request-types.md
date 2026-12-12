@@ -27,6 +27,12 @@ Examples of the existing service request types included:
 
 The existing **Request admin access** request type was used for the custom-field exercise.
 
+<img width="2545" height="1401" alt="image" src="https://github.com/user-attachments/assets/f9e3afcf-09a5-4987-81bd-2dd0c854a020" />
+
+
+<img width="2548" height="1399" alt="image" src="https://github.com/user-attachments/assets/3449dc53-6a2d-458e-ad46-b44ad1761913" />
+
+
 ## 3. Review the Get IT Help Request Form
 
 Open **Get IT help** from the Request types page.
@@ -44,6 +50,11 @@ The Request form contained the following fields in the **Details** section:
 | Attachment | Supporting files or screenshots |
 
 The **View in Portal** option opened the customer-facing version of this request form. The portal form also displayed the requester field, **Raise this request on behalf of**, and the **Send** and **Cancel** actions.
+
+<img width="2547" height="1398" alt="image" src="https://github.com/user-attachments/assets/3175117b-ee85-48ff-a272-4744ea4d4899" />
+
+<img width="2547" height="1396" alt="image" src="https://github.com/user-attachments/assets/ad5dff72-49f2-48b1-a630-da789593ec8d" />
+
 
 ## 4. Verify an Existing Request in the Customer Portal
 
@@ -64,7 +75,7 @@ Observed request:
 
 This confirmed that the request created during Queue Management could also be viewed from the customer portal.
 
-![Customer portal request list](screenshots/03-customer-requests-list.png)
+<img width="2544" height="1399" alt="image" src="https://github.com/user-attachments/assets/2bf9d8e5-076b-4326-8340-d6f673f6e8c1" />
 
 ## 5. Create a Custom Field
 
@@ -84,6 +95,16 @@ From the **Fields** section of the Request admin access configuration page:
 
 **Plain text only** was selected because the field only needs a written explanation. Rich-text formatting was not necessary for this use case.
 
+<img width="1166" height="527" alt="image" src="https://github.com/user-attachments/assets/dbb9a8bb-8900-41cb-ae4b-80cd0d0df762" />
+
+<img width="1008" height="553" alt="image" src="https://github.com/user-attachments/assets/6c3353aa-d8f7-4e79-b7bf-d7ec54925281" />
+
+<img width="1007" height="553" alt="image" src="https://github.com/user-attachments/assets/0767bca3-6bcf-4590-83a8-9e6900d31894" />
+
+<img width="1009" height="554" alt="image" src="https://github.com/user-attachments/assets/6bc46d19-a217-44fa-83a9-1cffe919636c" />
+
+<img width="216" height="521" alt="image" src="https://github.com/user-attachments/assets/643d5d8c-9934-47ce-b040-d5a22c1db11f" />
+
 ## 6. Add the Custom Field to the ISDL Field Configuration Scheme
 
 During field creation, the available field scheme options included:
@@ -96,6 +117,10 @@ The **Jira Service Management field configuration scheme** for space **ISDL** wa
 The field was then added using **Add to 1 field scheme**.
 
 This associated the custom field with the Jira Service Management field configuration scheme used by the IT Service Desk Lab space.
+
+<img width="1006" height="555" alt="image" src="https://github.com/user-attachments/assets/f94d759d-209b-4304-85a3-fcff5330b15f" />
+
+<img width="1007" height="552" alt="image" src="https://github.com/user-attachments/assets/e1d4afdb-66b7-4322-bd53-fb48cfe7107e" />
 
 ## 7. Add the Custom Field to the Request Form
 
@@ -112,6 +137,10 @@ After creating the custom field:
 
 Creating a custom field and adding it to a field configuration scheme does not, by itself, place it on a customer request form. The field also needs to be added to the relevant Request form.
 
+<img width="1010" height="554" alt="image" src="https://github.com/user-attachments/assets/f3ce1a33-c182-4aa6-9f06-d685beabd845" />
+
+<img width="1007" height="554" alt="image" src="https://github.com/user-attachments/assets/79d38203-2059-46d6-9cd7-ed584008dc5c" />
+
 ## 8. Verify the Form in the Customer Portal
 
 From the **Request admin access** configuration page, select **View in Portal**.
@@ -123,6 +152,9 @@ The field description was configured to tell requesters what information to prov
 > Explain why you need administrator access and describe the tasks you intend to perform.
 
 The request was not submitted during this exercise. The purpose was to verify the customer-facing form configuration.
+
+<img width="2545" height="1398" alt="image" src="https://github.com/user-attachments/assets/1c58ed97-a0e6-4ba5-b1b9-2c49ed1f7df2" />
+
 
 ## 9. Key Learning Outcomes
 
