@@ -1,4 +1,4 @@
-# Customer Portal
+# Jira Service Management – Customer Portal
 
 ## 1. Objective
 
